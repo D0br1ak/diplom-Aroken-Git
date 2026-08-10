@@ -386,7 +386,7 @@
 }
 
 .card__img:hover img {
-  opacity: 0.5;
+  opacity: 0.6;
 }
 
 .card__img::after {
@@ -529,7 +529,7 @@
   width: 100%;
   height: 100%;
   background: var(--accent-bg);
-  opacity: 0.5;
+  opacity: 0.6;
   z-index: 0;
 }
 
@@ -589,7 +589,7 @@
 .information__tab-controls__link {
   position: relative;
   z-index: 1;
-  opacity: .5;
+  opacity: .6;
 }
 
 .information__tab-controls__link--active {
